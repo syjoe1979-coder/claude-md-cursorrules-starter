@@ -1,0 +1,55 @@
+# Paths the AI agent should not read: they waste tokens or contain secrets.
+# For Cursor, copy this file to .cursorignore.
+
+# Dependencies
+node_modules/
+.pnpm-store/
+vendor/
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Build output and caches
+dist/
+build/
+out/
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.cache/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+target/
+*.min.js
+*.map
+
+# Lockfiles (large and generated)
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+poetry.lock
+Cargo.lock
+
+# Logs and local data
+*.log
+logs/
+tmp/
+*.sqlite
+*.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+secrets/
+credentials*.json

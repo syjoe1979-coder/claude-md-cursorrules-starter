@@ -1,4 +1,5 @@
 > 🇰🇷 **한국어 사용자이신가요?** [한국어 안내 및 2주 런칭 특가 바로가기](#-한국어-안내)
+
 # claude-code-starter: a ready-made AI coding setup for any repo
 
 A minimal, copy-paste setup that makes **Claude Code** (and Cursor) cheaper and safer on an existing repo:
@@ -51,6 +52,8 @@ get a score, the top issues and what to fix first in about 15 seconds.
 If you want the tailored version, the audit page can generate a ZIP with a `CLAUDE.md`, ignore file and
 permission settings built for your repo, plus a step-by-step `START_HERE.md`. *(Disclosure: I built that tool.)*
 
+*(2-week launch promo: ~~$19~~ → **$10**)*
+
 ## FAQ
 
 **Does this send my code anywhere?** No. These files run locally. The optional online audit only reads file
@@ -75,7 +78,7 @@ MIT. Use it, fork it, adapt it.
 이 저장소는 무료 스타터 템플릿을 제공합니다. 내 프로젝트 스택에 딱 맞는 **맞춤형 AI 코딩 세팅 ZIP(바로 압축 해제 후 적용)**이 필요하다면 아래에서 1분 만에 무료 진단부터 받아보세요.
 
 ### 무료 진단 & 맞춤 세팅 생성
-👉 **[내 프로젝트 AI 코딩 세팅 무료 진단하기](https://web-production-e6e1bf3c.up.railway.app/?utm_source=github&utm_medium=readme&utm_campaign=starter_kr)**
+👉 **[내 프로젝트 AI 코딩 세팅 무료 진단하기](https://web-production-e6e1bf3c.up.railway.app/?utm_source=github&utm_campaign=lead_magnet&utm_content=readme_kr_bottom)**
 
-* **포함 구성:** 프로젝트 구조 맞춤 `CLAUDE.md`, `.cursorrules`, 에이전트 워크플로우 규칙, 3분 적용 가이드(`START_HERE.md`)
+* **포함 구성:** 프로젝트 구조 맞춤 `CLAUDE.md`, `.claudeignore`, `.claude/settings.json`(권한 설정), 보안 훅(위험 명령 차단), 3분 적용 가이드(`START_HERE.md`)
 * **2주 런칭 특가:** 정가 ~~9,900원~~ → **4,900원 (50% OFF)** · 카드 / 애플페이 간편결제 지원
